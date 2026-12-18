@@ -208,7 +208,8 @@ DOMAIN-SUFFIX,thinkorswim.com
 DOMAIN-SUFFIX,tdameritrade.com
 
 # Huatai International / Zhangle Global 涨乐全球通
-DOMAIN-SUFFIX,htsc.com
+DOMAIN-SUFFIX,cmpassport.com
+DOMAIN-SUFFIX,geetest.htsc.com
 DOMAIN-SUFFIX,c.zhangle.com
 DOMAIN-SUFFIX,htsc.com.hk
 DOMAIN-SUFFIX,zlglobal.htsc.com.hk
